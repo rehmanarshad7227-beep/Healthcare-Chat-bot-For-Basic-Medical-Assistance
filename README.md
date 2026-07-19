@@ -15,7 +15,7 @@ A Final Year Project (FYP) Android application built with **Flutter**, **Firebas
 See **SETUP_GUIDE.md** for full step-by-step instructions:
 1. `flutter pub get`
 2. Set up Firebase (Auth + Firestore) — add `google-services.json`
-3. Add your Gemini API key in `lib/services/gemini_service.dart`
+3. Add your Groq API key in `lib/services/groq_service.dart`
 4. `flutter run`
 
 ## Disclaimer
